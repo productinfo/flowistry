@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1653761959203,
-  "repoUrl": "https://github.com/willcrichton/flowistry",
+  "lastUpdate": 1798279768194,
+  "repoUrl": "https://github.com/productinfo/flowistry",
   "entries": {
     "Benchmark": [
       {
@@ -671,6 +671,174 @@ window.BENCHMARK_DATA = {
             "name": "Nested Structs (max)/Flow + Deps",
             "value": 130249327,
             "range": "± 3294628",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wcrichto@cs.stanford.edu",
+            "name": "Will Crichton",
+            "username": "willcrichton"
+          },
+          "committer": {
+            "email": "wcrichto@cs.stanford.edu",
+            "name": "Will Crichton",
+            "username": "willcrichton"
+          },
+          "distinct": true,
+          "id": "693ceda925bd1d39d8de413ce239cfa6a87bb665",
+          "message": "Remove unused rustc extern crates",
+          "timestamp": "2026-05-22T16:40:19+02:00",
+          "tree_id": "33005fa0ea168f20a5619d1df03cb9aca28ebedb",
+          "url": "https://github.com/productinfo/flowistry/commit/693ceda925bd1d39d8de413ce239cfa6a87bb665"
+        },
+        "date": 1798279764061,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "Locations (min)/Flow",
+            "value": 130238,
+            "range": "± 2469",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Locations (min)/Flow + Deps",
+            "value": 157174,
+            "range": "± 1984",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Locations (max)/Flow",
+            "value": 667250,
+            "range": "± 22504",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Locations (max)/Flow + Deps",
+            "value": 838242,
+            "range": "± 7245",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Unique Lifetimes (min)/Flow",
+            "value": 3292338,
+            "range": "± 47004",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Unique Lifetimes (min)/Flow + Deps",
+            "value": 5291630,
+            "range": "± 78244",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Unique Lifetimes (max)/Flow",
+            "value": 99942727,
+            "range": "± 3295479",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Unique Lifetimes (max)/Flow + Deps",
+            "value": 188035022,
+            "range": "± 3459932",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Infoflow (min)/Flow",
+            "value": 3175798,
+            "range": "± 35873",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Infoflow (min)/Flow + Deps",
+            "value": 16971483,
+            "range": "± 170659",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Infoflow (max)/Flow",
+            "value": 101255038,
+            "range": "± 5380032",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Infoflow (max)/Flow + Deps",
+            "value": 1438250280,
+            "range": "± 7128441",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Places (min)/Flow",
+            "value": 232808,
+            "range": "± 3002",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Places (min)/Flow + Deps",
+            "value": 288382,
+            "range": "± 3595",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Places (max)/Flow",
+            "value": 1202277,
+            "range": "± 21140",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Places (max)/Flow + Deps",
+            "value": 1501844,
+            "range": "± 15355",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Same Lifetime (min)/Flow",
+            "value": 17380085,
+            "range": "± 949535",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Same Lifetime (min)/Flow + Deps",
+            "value": 45498249,
+            "range": "± 980541",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Same Lifetime (max)/Flow",
+            "value": 533003277,
+            "range": "± 5809468",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Same Lifetime (max)/Flow + Deps",
+            "value": 2340205211,
+            "range": "± 20702635",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Nested Structs (min)/Flow",
+            "value": 1822795,
+            "range": "± 34828",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Nested Structs (min)/Flow + Deps",
+            "value": 2727023,
+            "range": "± 61949",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Nested Structs (max)/Flow",
+            "value": 29549507,
+            "range": "± 1112883",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "Nested Structs (max)/Flow + Deps",
+            "value": 43774960,
+            "range": "± 1978633",
             "unit": "ns/iter"
           }
         ]
